@@ -1,0 +1,602 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hi Melody", cursive, sans-serif;
+  background: url("https://sf-static.upanhlaylink.com/img/image_202508240c84c46bd078fec4b4ae54b142bddc60.jpg")
+    no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  text-align: center;
+  color: #333;
+  padding-top: 60px; 
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background-color: #fff9d6; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  font-family: "Bagel Fat One", cursive;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+
+.nav-link {
+  color: #3e3e3e;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #3e3e3e;
+  color: #dc8be0;
+  cursor: pointer;
+}
+
+
+.footer {
+  background: #fbf3c1;
+  text-align: center;
+  padding: 10px 0;
+  font-family: "Bagel Fat One", sans-serif;
+  color: #3e3e3e;
+  font-size: 20px;
+  font-weight: 600;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+}
+
+.digital_artwork {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body .digital_artwork {
+    font-family: "Hi Melody", sans-serif;
+    background-color: #ffffff;
+    color: #3e3e3e;
+    text-align: center;
+    font-size: 48px;
+    padding: 20px;
+  }
+
+  .top-bar {
+    background: #dc8be0;
+    padding: 12px 15px;
+    text-align: left;
+    font-family: "Bagel Fat One", sans-serif;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .back-btn {
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+  }
+
+  footer {
+    background: #dc8be0;
+    text-align: center;
+    padding: 10px 0;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+    font-size: 18px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    object-fit: cover;
+  }
+
+  .gallery figure {
+    background: #fff;
+    border: 2px solid #f3c1fb;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    object-fit: cover;
+  }
+
+  .gallery figure:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .gallery figcaption {
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: "Hi Melody", sans-serif;
+    color: #3e3e3e;
+  }
+  .art-desc {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 28px;
+  }
+}
+
+.branding-design {
+  body {
+    font-family: "Hi Melody", sans-serif;
+    background-color: #ffffff;
+    color: #3e3e3e;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .top-bar {
+    background: #e5007e;
+    padding: 12px 15px;
+    text-align: left;
+    font-family: "Bagel Fat One", sans-serif;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .back-btn {
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+  }
+
+  .branding-header {
+    margin: 30px auto;
+    max-width: 800px;
+    padding: 0 20px;
+  }
+
+  .branding-icon {
+    width: 150px;
+    display: block;
+    margin: 0 auto 10px;
+  }
+
+  .h1 {
+    font-family: "Bagel Fat One", sans-serif;
+    font-size: 28px;
+    margin: 10px 0 5px;
+  }
+
+  .h2 {
+    font-size: 20px;
+    font-weight: normal;
+  }
+
+  .branding-desc {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .branding-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+  }
+
+  .branding-gallery img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .branding-logo {
+    margin: 40px auto;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+  }
+
+  .branding-logo h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-size: "Hi Melody", sans-serif;
+  }
+
+  .branding-logo img {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  footer {
+    background: #e5007e;
+    text-align: center;
+    padding: 10px 0;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+    font-size: 20px;
+    font-weight: 600;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+}
+
+
+body.app-design {
+  font-family: "Hi Melody", sans-serif;
+  background-color: #ffffff; 
+  color: #3e3e3e;
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+  margin: 0;
+}
+
+.app-design .top-bar {
+  background: #a0eacf;
+  padding: 12px 15px;
+  text-align: left;
+  font-family: "Bagel Fat One", sans-serif;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.app-design .back-btn {
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "Bagel Fat One", sans-serif;
+  color: #3e3e3e;
+}
+
+.app-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.app-gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.app-design footer {
+  background: #a0eacf;
+  text-align: center;
+  padding: 10px 0;
+  font-family: "Bagel Fat One", sans-serif;
+  color: #3e3e3e;
+  font-size: 16px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.app-header h1 {
+  font-size: 48px;
+}
+
+.icon-design {
+  .body {
+    font-family: "Hi Melody", sans-serif;
+    background: #ffffff; 
+        color: #3e3e3e;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .top-bar {
+    background: #ff9306;
+    padding: 12px 15px;
+    text-align: left;
+    font-family: "Bagel Fat One", sans-serif;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .back-btn {
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+  }
+
+  .icon-header {
+    margin: 30px auto;
+    max-width: 800px;
+    padding: 0 20px;
+  }
+
+  .icon-icon {
+    width: 150px;
+    display: block;
+    margin: 0 auto 10px;
+  }
+
+  .h1 {
+    font-family: "Bagel Fat One", sans-serif;
+    font-size: 28px;
+    margin: 10px 0 5px;
+  }
+
+  .h2 {
+    font-size: 20px;
+    font-weight: normal;
+  }
+
+  .icon-desc {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .icon-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+  }
+
+  .icon-gallery img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .icon-logo {
+    margin: 40px auto;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+  }
+
+  .icon-logo h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-size: "Hi Melody", sans-serif;
+  }
+
+  .icon-logo img {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  footer {
+    background: #ff9306;
+    text-align: center;
+    padding: 10px 0;
+    font-family: "Bagel Fat One", sans-serif;
+    color: #3e3e3e;
+    font-size: 20px;
+    font-weight: 600;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+}
+
+body.about-me {
+  font-family: "Hi Melody", sans-serif;
+  background: #ffffff;
+  color: #000; 
+  text-align: center;
+  font-size: 18px;
+  padding: 20px;
+}
+
+.top-bar {
+  background: #0011FF;
+  padding: 12px 15px;
+  text-align: left;
+  font-family: "Bagel Fat One", sans-serif;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.back-btn {
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "Bagel Fat One", sans-serif;
+  color: #ffffff;
+}
+
+.about-header {
+  margin: 90px auto 30px;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.flower-icon {
+  width: 150px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+h1 {
+  font-family: "Bagel Fat One", sans-serif;
+  font-size: 28px;
+  margin: 10px 0 5px;
+}
+
+.profile-pic img {
+  max-width: 40%;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: block;
+}
+
+.about-desc {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 28px;
+  color: #333; 
+}
+
+.icon-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.icon-gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.icon-logo {
+  margin: 40px auto;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.icon-logo h3 {
+  font-family: "Hi Melody", sans-serif;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.icon-logo img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+footer {
+  background: #0011FF;
+  text-align: center;
+  padding: 10px 0;
+  font-family: "Bagel Fat One", sans-serif;
+  color: #ffffff;
+  font-size: 20px;
+   position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+
+
+/* Mobile ≤ 600px */
+@media (max-width: 600px) {
+  .top-bar {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .top-bar img {
+    width: 20px;
+    height: 20px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+/* Tablet 601px – 1024px */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .top-bar {
+    justify-content: space-between;
+    padding: 10px 40px;
+  }
+
+  .top-bar img {
+    width: 22px;
+    height: 22px;
+  }
+
+  footer {
+    font-size: 15px;
+  }
+}
+
+/* Desktop ≥ 1025px */
+@media (min-width: 1025px) {
+  .top-bar {
+    justify-content: space-between;
+    padding: 10px 60px;
+  }
+
+  .top-bar img {
+    width: 24px;
+    height: 24px;
+  }
+
+  footer {
+    font-size: 16px;
+  }
+}
